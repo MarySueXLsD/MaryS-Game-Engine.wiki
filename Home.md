@@ -13,5 +13,5 @@ Key pillars:
 
 > **Quick links:**  
 > * [Getting Started](Getting-Started) – build & launch  
-> * [Architecture](Architecture) – high‑level internals  
-> * [Contributing](Contributing) – issues, PR flow  
+> * Architecture – high‑level internals  
+> * Contributing – issues, PR flow  
