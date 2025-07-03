@@ -16,6 +16,6 @@
 * Open Scene Editor, move an object, watch the change live.
 
 ## Folder Layout
-/Desktop    # Engine desktop shortcuts & docs
-/Modules    # Editor plugins (DLLs)
-/Games      # Each game lives here
+* /Desktop    # Engine desktop shortcuts & docs
+* /Modules    # Editor plugins (DLLs)
+* /Games      # Each game lives here
