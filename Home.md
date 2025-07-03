@@ -1,6 +1,7 @@
 # MaryS Game Engine
 
 **MaryS** is an open‑source, C#/MonoGame–based 2D engine focused on turn‑based games but flexible enough for any 2D project.  
+
 Key pillars:
 
 | Pillar | Highlights |
